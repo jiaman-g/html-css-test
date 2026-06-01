@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>자기소개서</title>
+    <style>
+        body{font-family: Arial, Helvetica, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;line-height:1.6;padding:24px;color:#222}
+        .container{max-width:760px;margin:0 auto}
+        h1{font-size:36px;margin-bottom:8px}
+        p.intro{color:#444;margin-top:0}
+        section{margin-top:18px}
+        img.profile{max-width:240px;height:auto;display:block;margin:8px 0}
+        ul{margin-top:6px}
+        table{border-collapse:collapse;margin-top:8px}
+        table td, table th{border:1px solid #aaa;padding:6px}
+        .audio-link{margin-left:8px;font-size:14px}
+        form input[type="text"], form textarea{width:100%;padding:6px;border:1px solid #ccc;border-radius:3px}
+        form button{margin-top:6px;padding:6px 12px}
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>자기소개서</h1>
+        <p class="intro">안녕하세요. 제 이름은 <strong style="color: blue">배상인</strong>입니다. 이 수업으로 <strong style="color: blue">완전 초보를 탈출</strong>, 수료하는 것이 목표입니다.</p>
+
+        <section>
+            <h2>좋아하는 과일</h2>
+            <ul style="color: red">
+                <li>사과</li>
+                <li>배</li>
+                <li>홍씨</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>좋아하는 가수</h2>
+            <img class="profile" src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/%ED%99%8D%EC%9D%B4%EC%82%AD_20250517.jpg/250px-%ED%99%8D%EC%9D%B4%EC%82%AD_20250517.jpg" alt="홍이삭 사진">
+            <div><a href=" https://www.instagram.com/pngisac/" target="_blank">홍이삭 인스타그램</a></div>
+            <div><a href="https://youtu.be/nUTvfKu7q3c?si=UGPvI5P9u_U5QngT" target="_blank">하나님의 세계(with)홍이삭</a></div>
+        </section>
+
+        <section>
+            <h2>좋아하는 노래</h2>
+            <audio controls>
+                <source src="https://www.w3schools.com/html/horse.mp3" type="audio/mpeg">
+                브라우저가 오디오 요소를 지원하지 않습니다.
+            </audio>
+            <a class="audio-link" href="https://www.w3schools.com/html/horse.mp3" target="_blank">오디오 별도 보기</a>
+        </section>
+
+        <section>
+            <h2>인적사항</h2>
+            <table>
+                <tr><th>질문</th><th>답변</th></tr>
+                <tr><td>사는 곳</td><td>나마음속</td></tr>
+                <tr><td>나이</td><td>17살</td></tr>
+            </table>
+            <p>테이블 쓰는 방법을 모르겠다고? 그럼 검색해봐!</p>
+        </section>
+
+        <section>
+            <h2>연락&문의</h2>
+            <form action="#" method="post">
+                <label for="message">궁금한 사항을 적어주세요</label>
+                <textarea id="message" name="message" rows="4"></textarea>
+                <button type="submit">전송</button>
+            </form>
+        </section>
+    </div>
+</body>
+</html>
